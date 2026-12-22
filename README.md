@@ -13,6 +13,7 @@ topoftheblock.github.io
 
 [Finished - Sensitivity of the Autoresearch Loop](https://github.com/topoftheblock/autoresearch) - Studied how the different components of the program.md file influence the search as well as output behavior of Karpathy's autoresearch loop
 
+---
 
 [Work in progress - Backtesting Strategy with Autoresearch](https://github.com/topoftheblock/autoresearch-backtesting) - An automated machine learning pipeline that predicts the daily directional movement of the S&P 500 ETF. The system uses an autonomous Large Language Model agent to iteratively rewrite its own PyTorch neural network architecture, optimizing for improved Sharpe Ratio and Strategy Return in a simulated trading environment.
 
@@ -37,7 +38,11 @@ topoftheblock.github.io
 
 [Work in progress -  Mechanism Design in AI Alignment ](https://github.com/topoftheblock/mechanism-design-x-AI-alignment) - Do AI agents respond to incentives the way mechanism design predicts?
 
+---
+
 [Discontinued - Fine Tuning LLM For Financial Sentiment](https://github.com/topoftheblock/Fine-Tuning-LLM-For-Financial-Sentiment) - An end-to-end real-time data pipeline for ingesting financial social media text, analyzing its sentiment using a fine-tuned Large Language Model powered by Apple's MLX, and visualizing the results.
+
+---
 
 control loops for ai agents
 
