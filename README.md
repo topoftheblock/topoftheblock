@@ -1,4 +1,6 @@
+topoftheblock.github.io
 
+---
 [Finished - AI Assistant for Ikea Instructions using Agents](https://github.com/KenanKhauto/IKEA_assembly_guide_assistent) - A smart assistant that helps users interpret IKEA assembly manuals — making complex instructions easier to understand and act upon. Designed as a full-stack application with AI-driven components to analyze assembly instructions from PDFs and images.
   
 [Finished - Multimodal Full-Stack Application](https://github.com/topoftheblock/Multimodal_Parliament_Explorer) - Multimodal Parliament Explorer is a Java-based, MongoDB-backed platform designed to autonomously ingest, deeply analyze, and interactively present parliamentary data from the German Bundestag. By combining web scraping, advanced Natural Language Processing, and dynamic document generation, it provides a comprehensive tool for political text
