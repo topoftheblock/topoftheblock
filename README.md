@@ -38,9 +38,7 @@ topoftheblock.github.io
 
 [Work in progress -  Mechanism Design in AI Alignment ](https://github.com/topoftheblock/mechanism-design-x-AI-alignment) - Do AI agents respond to incentives the way mechanism design predicts?
 
----
-
-[Discontinued - Fine Tuning LLM For Financial Sentiment](https://github.com/topoftheblock/Fine-Tuning-LLM-For-Financial-Sentiment) - An end-to-end real-time data pipeline for ingesting financial social media text, analyzing its sentiment using a fine-tuned Large Language Model powered by Apple's MLX, and visualizing the results.
+[Work in progress - Fine Tuning LLM For Financial Sentiment](https://github.com/topoftheblock/Fine-Tuning-LLM-For-Financial-Sentiment) - An end-to-end real-time data pipeline for ingesting financial social media text, analyzing its sentiment using a fine-tuned Large Language Model powered by Apple's MLX, and visualizing the results.
 
 ---
 
