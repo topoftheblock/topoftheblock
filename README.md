@@ -13,13 +13,12 @@ topoftheblock.github.io
 
 [Finished - Sensitivity of the Autoresearch Loop](https://github.com/topoftheblock/autoresearch) - Studied how the different components of the program.md file influence the search as well as output behavior of Karpathy's autoresearch loop
 
+[Finished - RAG Application in Java](https://github.com/topoftheblock/ChatBundestag) - A Java application for parsing XML protocols from the German Bundestag, loading them into a Neo4j graph database, and enabling natural-language querying via an AI-powered RAG pipeline.
 ---
 
 [Work in progress - Backtesting Strategy with Autoresearch](https://github.com/topoftheblock/autoresearch-backtesting) - An automated machine learning pipeline that predicts the daily directional movement of the S&P 500 ETF. The system uses an autonomous Large Language Model agent to iteratively rewrite its own PyTorch neural network architecture, optimizing for improved Sharpe Ratio and Strategy Return in a simulated trading environment.
 
 [Work in progress - Agentic Data Scientist](https://github.com/topoftheblock/Autonomous-Data-Scientist) - A fully hands-off AI agent that acts like a data scientist: it inspects data, cleans it, runs statistical analyses, creates visualizations, and compiles a final Markdown report — all without human intervention.
-
-[Work in progress - RAG Application in Java](https://github.com/topoftheblock/ChatBundestag) - A Java application for parsing XML protocols from the German Bundestag, loading them into a Neo4j graph database, and enabling natural-language querying via an AI-powered RAG pipeline.
   
 [Work in progress - RAG Application in Python](https://github.com/topoftheblock/Financial-Report-ChatBot-Using-RAG-For-10-K-SEC-Filings) - A Retrieval-Augmented Generation chatbot tailored for extracting quantitative metrics and qualitative insights from SEC 10-K financial filings using natural language.
 
