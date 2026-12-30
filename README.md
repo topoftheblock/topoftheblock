@@ -50,4 +50,6 @@ physical ai with Jetson
 
 synthetic time series
 
+qwixx optimal strategy
+
 
